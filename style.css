@@ -29,8 +29,8 @@ textarea {
 
 header {
   min-height: 92vh;
-  background: linear-gradient(180deg, rgba(6, 78, 59, 0.82), rgba(0, 151, 83, 0.56)),
-    url("https://www.inamigosfoundation.org.in/public/storage/gallery/1738054440.jpg") center/cover no-repeat;
+  background: linear-gradient(180deg, rgba(6, 78, 59, 0.78), rgba(0, 151, 83, 0.52)),
+    url("images/hero-community.jpg") center/cover no-repeat;
   display: flex;
   flex-direction: column;
 }
